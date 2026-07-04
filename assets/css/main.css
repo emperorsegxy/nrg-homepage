@@ -1,0 +1,39 @@
+:root {
+  --color-navy: #0f2540;
+  --color-teal: #1fa6a0;
+  --color-teal-dark: #12716c;
+  --color-text-primary: #151a20;
+  --color-text-secondary: #5b6572;
+  --color-text-muted: #6b7280;
+  --color-border: #e2e5ea;
+  --color-border-light: #eceef1;
+  --color-surface-muted: #f7f8fa;
+  --color-success: #2e9e4f;
+  --color-star: #e6a23c;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(31, 166, 160, 0.25);
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  color: #151a20;
+}
+
+a {
+  font-family: inherit;
+}
